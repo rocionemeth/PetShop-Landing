@@ -2,7 +2,7 @@
 
 **Demo en vivo:** https://rocionemeth.github.io/PetShop-Landing/
 
-![Preview de Patitas Felices](img/preview.png)
+<img src="img/preview.png" alt="Preview de Patitas Felices" width="600" />
 
 ## Sobre el proyecto
 
