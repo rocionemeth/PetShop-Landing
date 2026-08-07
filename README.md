@@ -2,6 +2,8 @@
 
 **Demo en vivo:** https://rocionemeth.github.io/PetShop-Landing/
 
+![Preview de Patitas Felices](img/preview.png)
+
 ## Sobre el proyecto
 
 Sitio de una sola página (one-page) para una tienda de mascotas llamada **Patitas Felices**. Incluye venta de productos, servicios de peluquería, veterinaria, adiestramiento y guardería.
